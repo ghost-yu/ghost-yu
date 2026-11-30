@@ -16,6 +16,9 @@
 ### 01 / About me
 
 你好，我是 **ghost-yu**，一名 CS / AI 方向的大学生。
+目前计划：
+1.制作wechatbackup。
+2.完善多模态相关笔记。
 
 <p><strong>Systems</strong></p>
 <p>
